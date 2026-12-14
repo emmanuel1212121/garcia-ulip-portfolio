@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>this is home page</h1>
+    <a href="<?= base_url('apage')?>">about</a>
+    <a href="<?= base_url('cpage')?>">contact</a>
+    <a href="<?= base_url('hpage')?>">home</a>
+</body>
+</html>
